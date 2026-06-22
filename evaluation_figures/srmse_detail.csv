@@ -1,0 +1,99 @@
+order,n_combos_of_this_order,features,GAN_SRMSE,GAN_n_cells,Diffusion_SRMSE,Diffusion_n_cells,LLM_SRMSE,LLM_n_cells
+1,7,age_group,0.2266,11,0.2302,11,0.1358,11
+1,7,gender,0.0445,2,0.0084,2,0.0817,2
+1,7,employment_status,0.1471,7,0.2532,7,0.1664,7
+1,7,driving_license,0.0417,3,0.2491,3,0.1765,3
+1,7,mobility_status,0.0803,3,0.2220,3,0.0455,3
+1,7,household_size,0.1323,5,0.2455,5,0.1347,5
+1,7,num_vehicles,0.0646,4,0.1483,4,0.2217,4
+2,21,age_group | gender,0.2576,22,0.2355,22,0.1708,22
+2,21,age_group | employment_status,0.5074,77,0.6338,77,0.3889,77
+2,21,age_group | driving_license,0.3497,33,0.4568,33,0.2802,33
+2,21,age_group | mobility_status,0.3608,33,0.4984,33,0.2391,33
+2,21,age_group | household_size,0.3670,55,0.4551,55,0.2588,55
+2,21,age_group | num_vehicles,0.3358,44,0.3928,44,0.3809,44
+2,21,gender | employment_status,0.1751,14,0.2567,14,0.1999,14
+2,21,gender | driving_license,0.0692,6,0.2513,6,0.2039,6
+2,21,gender | mobility_status,0.1353,6,0.2230,6,0.1119,6
+2,21,gender | household_size,0.1502,10,0.2518,10,0.1624,10
+2,21,gender | num_vehicles,0.0892,8,0.1506,8,0.2436,8
+2,21,employment_status | driving_license,0.2387,21,0.5108,21,0.3387,21
+2,21,employment_status | mobility_status,0.2341,21,0.5303,21,0.2698,21
+2,21,employment_status | household_size,0.3303,35,0.5178,35,0.2900,35
+2,21,employment_status | num_vehicles,0.2758,28,0.4249,28,0.4144,28
+2,21,driving_license | mobility_status,0.1030,9,0.5095,9,0.2293,9
+2,21,driving_license | household_size,0.1731,15,0.4772,15,0.2532,15
+2,21,driving_license | num_vehicles,0.1786,12,0.4046,12,0.4191,12
+2,21,mobility_status | household_size,0.1974,15,0.5120,15,0.1986,15
+2,21,mobility_status | num_vehicles,0.1444,12,0.3913,12,0.3166,12
+2,21,household_size | num_vehicles,0.1885,20,0.3664,20,0.3251,20
+3,35,age_group | gender | employment_status,0.5713,154,0.6437,154,0.4472,154
+3,35,age_group | gender | driving_license,0.3964,66,0.4700,66,0.3219,66
+3,35,age_group | gender | mobility_status,0.4157,66,0.5052,66,0.2780,66
+3,35,age_group | gender | household_size,0.4139,110,0.4787,110,0.3262,110
+3,35,age_group | gender | num_vehicles,0.3782,88,0.4022,88,0.4115,88
+3,35,age_group | employment_status | driving_license,0.8727,231,1.1387,231,0.7590,231
+3,35,age_group | employment_status | mobility_status,0.8227,231,1.1714,231,0.6575,231
+3,35,age_group | employment_status | household_size,0.8596,385,1.1270,385,0.7026,385
+3,35,age_group | employment_status | num_vehicles,0.7717,308,0.9640,308,0.9069,308
+3,35,age_group | driving_license | mobility_status,0.5752,99,0.8957,99,0.4605,99
+3,35,age_group | driving_license | household_size,0.5673,165,0.8239,165,0.4879,165
+3,35,age_group | driving_license | num_vehicles,0.5378,132,0.7058,132,0.7009,132
+3,35,age_group | mobility_status | household_size,0.5794,165,0.8925,165,0.4360,165
+3,35,age_group | mobility_status | num_vehicles,0.5303,132,0.7552,132,0.5810,132
+3,35,age_group | household_size | num_vehicles,0.5390,220,0.6861,220,0.6557,220
+3,35,gender | employment_status | driving_license,0.2697,42,0.5217,42,0.3695,42
+3,35,gender | employment_status | mobility_status,0.2916,42,0.5353,42,0.3069,42
+3,35,gender | employment_status | household_size,0.3633,70,0.5366,70,0.3417,70
+3,35,gender | employment_status | num_vehicles,0.3086,56,0.4314,56,0.4423,56
+3,35,gender | driving_license | mobility_status,0.1584,18,0.5115,18,0.2640,18
+3,35,gender | driving_license | household_size,0.1940,30,0.4851,30,0.2808,30
+3,35,gender | driving_license | num_vehicles,0.1974,24,0.4073,24,0.4385,24
+3,35,gender | mobility_status | household_size,0.2453,30,0.5192,30,0.2298,30
+3,35,gender | mobility_status | num_vehicles,0.1934,24,0.3933,24,0.3409,24
+3,35,gender | household_size | num_vehicles,0.2184,40,0.3749,40,0.3527,40
+3,35,employment_status | driving_license | mobility_status,0.3755,63,0.9728,63,0.5010,63
+3,35,employment_status | driving_license | household_size,0.4976,105,0.9415,105,0.5517,105
+3,35,employment_status | driving_license | num_vehicles,0.4339,84,0.7849,84,0.7698,84
+3,35,employment_status | mobility_status | household_size,0.4817,105,0.9833,105,0.4636,105
+3,35,employment_status | mobility_status | num_vehicles,0.4383,84,0.8146,84,0.6015,84
+3,35,employment_status | household_size | num_vehicles,0.4782,140,0.7525,140,0.6464,140
+3,35,driving_license | mobility_status | household_size,0.2665,45,0.9090,45,0.3490,45
+3,35,driving_license | mobility_status | num_vehicles,0.2829,36,0.7737,36,0.5731,36
+3,35,driving_license | household_size | num_vehicles,0.3333,60,0.6970,60,0.6078,60
+3,35,mobility_status | household_size | num_vehicles,0.2901,60,0.7286,60,0.4670,60
+4,35,age_group | gender | employment_status | driving_license,0.9675,462,1.1712,462,0.8290,462
+4,35,age_group | gender | employment_status | mobility_status,0.9283,462,1.1871,462,0.7236,462
+4,35,age_group | gender | employment_status | household_size,0.9573,770,1.1803,770,0.8248,770
+4,35,age_group | gender | employment_status | num_vehicles,0.8617,616,0.9846,616,0.9687,616
+4,35,age_group | gender | driving_license | mobility_status,0.6539,198,0.9098,198,0.5088,198
+4,35,age_group | gender | driving_license | household_size,0.6385,330,0.8620,330,0.5765,330
+4,35,age_group | gender | driving_license | num_vehicles,0.6007,264,0.7225,264,0.7396,264
+4,35,age_group | gender | mobility_status | household_size,0.6583,330,0.9184,330,0.5145,330
+4,35,age_group | gender | mobility_status | num_vehicles,0.5975,264,0.7661,264,0.6177,264
+4,35,age_group | gender | household_size | num_vehicles,0.6099,440,0.7181,440,0.7189,440
+4,35,age_group | employment_status | driving_license | mobility_status,1.4153,693,2.0571,693,1.2225,693
+4,35,age_group | employment_status | driving_license | household_size,1.4161,1155,1.9641,1155,1.2990,1155
+4,35,age_group | employment_status | driving_license | num_vehicles,1.3050,924,1.6919,924,1.6467,924
+4,35,age_group | employment_status | mobility_status | household_size,1.3558,1155,2.0415,1155,1.1551,1155
+4,35,age_group | employment_status | mobility_status | num_vehicles,1.2480,924,1.7235,924,1.3863,924
+4,35,age_group | employment_status | household_size | num_vehicles,1.2660,1540,1.6443,1540,1.5104,1540
+4,35,age_group | driving_license | mobility_status | household_size,0.9130,495,1.5525,495,0.7961,495
+4,35,age_group | driving_license | mobility_status | num_vehicles,0.8627,396,1.3110,396,1.0528,396
+4,35,age_group | driving_license | household_size | num_vehicles,0.9018,660,1.2356,660,1.1840,660
+4,35,age_group | mobility_status | household_size | num_vehicles,0.8400,660,1.2805,660,0.9993,660
+4,35,gender | employment_status | driving_license | mobility_status,0.4381,126,0.9843,126,0.5377,126
+4,35,gender | employment_status | driving_license | household_size,0.5380,210,0.9716,210,0.6052,210
+4,35,gender | employment_status | driving_license | num_vehicles,0.4796,168,0.7974,168,0.7996,168
+4,35,gender | employment_status | mobility_status | household_size,0.5467,210,1.0053,210,0.5219,210
+4,35,gender | employment_status | mobility_status | num_vehicles,0.4963,168,0.8227,168,0.6349,168
+4,35,gender | employment_status | household_size | num_vehicles,0.5312,280,0.7775,280,0.7025,280
+4,35,gender | driving_license | mobility_status | household_size,0.3190,90,0.9181,90,0.3828,90
+4,35,gender | driving_license | mobility_status | num_vehicles,0.3276,72,0.7764,72,0.5960,72
+4,35,gender | driving_license | household_size | num_vehicles,0.3663,120,0.7133,120,0.6434,120
+4,35,gender | mobility_status | household_size | num_vehicles,0.3499,120,0.7381,120,0.4996,120
+4,35,employment_status | driving_license | mobility_status | household_size,0.7360,315,1.7211,315,0.8356,315
+4,35,employment_status | driving_license | mobility_status | num_vehicles,0.6951,252,1.4413,252,1.0924,252
+4,35,employment_status | driving_license | household_size | num_vehicles,0.8052,420,1.3663,420,1.1908,420
+4,35,employment_status | mobility_status | household_size | num_vehicles,0.7283,420,1.3971,420,0.9480,420
+4,35,driving_license | mobility_status | household_size | num_vehicles,0.4912,180,1.2793,180,0.8457,180
